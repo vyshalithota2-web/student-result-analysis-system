@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Result Analysis System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Result Analysis System</h1>
+        <p>Enter student details and subject marks</p>
+
+        <form id="resultForm">
+
+            <label>Student Name</label>
+            <input type="text" id="name" required>
+
+            <label>Mathematics</label>
+            <input type="number" id="maths" min="0" max="100" required>
+
+            <label>Science</label>
+            <input type="number" id="science" min="0" max="100" required>
+
+            <label>Social</label>
+            <input type="number" id="social" min="0" max="100" required>
+
+            <label>Artificial Intelligence</label>
+            <input type="number" id="ai" min="0" max="100" required>
+
+            <label>Physics</label>
+            <input type="number" id="physics" min="0" max="100" required>
+
+            <button type="submit">Calculate Result</button>
+
+        </form>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
